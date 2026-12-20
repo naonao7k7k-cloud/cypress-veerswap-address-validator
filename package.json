@@ -1,0 +1,29 @@
+{
+  "name": "cypress-veerswap-address-validator",
+  "version": "1.0.0",
+  "description": "Custom Cypress commands for offline multi-chain cryptocurrency address format and destination-tag/memo validation in Web3 checkout E2E tests.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "homepage": "https://veerswap.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/naonao7k7k-cloud/cypress-veerswap-address-validator.git"
+  },
+  "keywords": [
+    "cypress",
+    "cypress-plugin",
+    "commands",
+    "crypto",
+    "web3",
+    "address",
+    "validator",
+    "memo"
+  ],
+  "peerDependencies": {
+    "cypress": ">=10.0.0"
+  },
+  "dependencies": {
+    "veerswap-address-validator": "^1.1.0"
+  }
+}
